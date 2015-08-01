@@ -9,7 +9,7 @@
 ##认领情况：
                    Line_number   people
          intro          6         无  
-         Chapter1      150        @AndyHelix  
+         Chapter1      150        [AndyHelix](https://github.com/AndyHelix)  
          Chapter2      342        无  
          Chapter3      318        无  
          Chapter4      356        无  
