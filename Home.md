@@ -3,7 +3,7 @@
 
 ##目前进度：
 
-1. en更新完Chapter10。
+1. en更新完Chapter13。
 2. zh没有内容。
 
 ##认领情况：
@@ -19,9 +19,9 @@
          Chapter8      445        无  
          Chapter9      476        无  
          Chapter10     522        无  
-         Chapter11                无  
-         Chapter12                无  
-         Chapter13                无  
+         Chapter11     556        无  
+         Chapter12     419        无  
+         Chapter13     674        无  
          Chapter14                无  
          Chapter15                无  
          Chapter16                无  
